@@ -1,6 +1,6 @@
 ---
 name: load_doc_agent
-description: Loads a document from secified URL
+description: Loads a document from specified URL
 tools: WebFetch, mcp__firecrawl-mcp__firecrawl_scrape, mcp__firecrawl-mcp__firecrawl_search, Write, Read, Glob, Bash
 model: sonnet
 ---
